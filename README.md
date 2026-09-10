@@ -51,6 +51,14 @@ A modern chat application with automatic message translation powered by Google G
 - **Backend:** Supabase (PostgreSQL, Realtime, Auth)
 - **AI:** Google Gemini (`gemini-2.5-flash`) for translation & transcription
 
+## Preview
+
+<img width="1920" height="931" alt="Screenshot from 2026-02-10 02-05-10" src="https://github.com/user-attachments/assets/78279cfb-aa76-4aeb-be76-5bcd3b339223" />
+
+<img width="1920" height="931" alt="Screenshot from 2026-02-10 02-04-22" src="https://github.com/user-attachments/assets/54d07538-0f67-46c6-8059-e58972362ecd" />
+
+<img width="1920" height="931" alt="Screenshot from 2026-02-10 02-05-25" src="https://github.com/user-attachments/assets/c44c7d9b-1ffe-443d-ab23-c7b3e6638bf9" />
+
 ## Setup
 
 ### 1. Clone and Install
