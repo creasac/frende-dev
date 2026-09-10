@@ -2,6 +2,8 @@
 
 A modern chat application with automatic message translation powered by Google Gemini. Connect with people who speak different languages effortlessly.
 
+<img width="1088" height="1088" alt="frende_logo" src="https://github.com/user-attachments/assets/199773e4-70f7-417b-8578-32d642e16b69" />
+
 ## Features
 
 ### Chat & Communication
