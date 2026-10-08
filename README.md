@@ -1,8 +1,14 @@
-# Frende - Real-time Chat with Auto-Translation
+<h3 align="center">frende</h3>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/199773e4-70f7-417b-8578-32d642e16b69" alt="" width="120" align="middle">
+</p>
+<p align="center">talk with anyone, anywhere</p>
+
+---
 
 A modern chat application with automatic message translation powered by Google Gemini. Connect with people who speak different languages effortlessly.
 
-<img width="1088" height="1088" alt="frende_logo" src="https://github.com/user-attachments/assets/199773e4-70f7-417b-8578-32d642e16b69" />
+The name combines **FR**ench, **EN**glish and **DE**utsch, a nod to friendship and multilingual conversation.
 
 ## Features
 
