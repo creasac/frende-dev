@@ -8,7 +8,7 @@
 
 A modern chat application with automatic message translation powered by Google Gemini. Connect with people who speak different languages effortlessly.
 
-The name combines **FR**ench, **EN**glish and **DE**utsch, a nod to friendship and multilingual conversation.
+The name combines **FR**ançais, **EN**glish and **DE**utsch, a nod to friendship and multilingual conversation.
 
 ## Features
 
